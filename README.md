@@ -1,3 +1,5 @@
+
+
 # email-crawler
 
 
@@ -33,4 +35,4 @@ npm test
 ```
 
 ## LICENSE
-MIT
+ISC
